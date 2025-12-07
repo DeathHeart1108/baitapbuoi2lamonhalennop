@@ -1,0 +1,9 @@
+D:\hocne\visual\ptb2\baitapbio2thuchanh\baitapbio2thuchanh\bin\Debug\baitapbio2thuchanh.exe.config
+D:\hocne\visual\ptb2\baitapbio2thuchanh\baitapbio2thuchanh\bin\Debug\baitapbio2thuchanh.exe
+D:\hocne\visual\ptb2\baitapbio2thuchanh\baitapbio2thuchanh\bin\Debug\baitapbio2thuchanh.pdb
+D:\hocne\visual\ptb2\baitapbio2thuchanh\baitapbio2thuchanh\obj\Debug\baitapthuchanhbuoi2.csproj.AssemblyReference.cache
+D:\hocne\visual\ptb2\baitapbio2thuchanh\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.Properties.Resources.resources
+D:\hocne\visual\ptb2\baitapbio2thuchanh\baitapbio2thuchanh\obj\Debug\baitapthuchanhbuoi2.csproj.GenerateResource.cache
+D:\hocne\visual\ptb2\baitapbio2thuchanh\baitapbio2thuchanh\obj\Debug\baitapthuchanhbuoi2.csproj.CoreCompileInputs.cache
+D:\hocne\visual\ptb2\baitapbio2thuchanh\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.exe
+D:\hocne\visual\ptb2\baitapbio2thuchanh\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.pdb
